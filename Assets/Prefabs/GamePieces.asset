@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8191fbcec96bc14299398446cd82e03, type: 3}
+  m_Name: GamePieces
+  m_EditorClassIdentifier: Assembly-CSharp::RoomPieces
+  ground: {fileID: 4548166612393643314, guid: 39440f981d90f374895c5abb9160a906, type: 3}
+  thorns: {fileID: 1949812115556513473, guid: 766940f96c19bf449b101f1b840d65cb, type: 3}
+  crate: {fileID: 9016923031085666633, guid: f16be245bc368e74b86022b437e7452e, type: 3}
+  creationSpot: {fileID: 679784634500793498, guid: 449ea55cdacf2e946b9d2f1942787f64, type: 3}
+  wormHead: {fileID: 3005174190978204313, guid: cdc5f72f989bc694981e2d4439c0a563, type: 3}
+  wormMiddle: {fileID: 1420286452867896685, guid: ba312131bae4ce848b2b3d5eb3fae09d, type: 3}
+  wormTail: {fileID: 3592262009557179332, guid: 2bf79710b6ba0d2408a3fe66c5eb0cd1, type: 3}
+  items:
+  - {fileID: 7307899929343716581, guid: a74ba8a687eb91343b9332ce5b8ef45c, type: 3}
+  - {fileID: 9183354056729900907, guid: b3bd154625533f54dae2be5a5805f974, type: 3}
+  - {fileID: 7151846093273857532, guid: c5e950787399dfe4b8bb188247be4440, type: 3}
+  - {fileID: 124939924034174016, guid: b1e5ec7d8380e7d429f62fc00e843dec, type: 3}
+  - {fileID: 4176504537557303871, guid: f19e0465d678efa44989208d102f7d3c, type: 3}
+  - {fileID: 8514266761787252507, guid: 27d6e82e58a50d14693a295595e05428, type: 3}
+  friends:
+  - {fileID: 4253482662758043514, guid: 347ab894021599c40a68802c407ff55d, type: 3}
+  - {fileID: 2162918160425150473, guid: 3d02d13410246fa46af96be6c543c858, type: 3}
+  - {fileID: 154632623957485537, guid: 454928b4bc35c474a8737a9db3b5b14d, type: 3}
+  - {fileID: 976283719908951214, guid: 97d3abb187836c847bbf4690b9c10ee5, type: 3}
+  - {fileID: 7450724484113128822, guid: 624e5d47b23b9f4498db335d1ce2924e, type: 3}
+  - {fileID: 3315555944993845544, guid: fffa7b3a53d4ddb47a36a5d2878054c2, type: 3}
