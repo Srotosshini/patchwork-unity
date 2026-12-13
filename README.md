@@ -21,7 +21,7 @@ Find the lost object, carry it to the Creation Spot, n it wakes up as a friend. 
 
 - `Assets/Scripts`: the game. `Rules.cs` is the puzzle logic, `Levels.cs` has the 6 maps as text, `GameManager.cs` runs the screens
 - `Assets/Editor`: `Patchwork > Build Game Scene` makes the prefabs n the scene from the models
-- `Assets/Models`: my models (Tripo AI)
+- `Assets/Models`: the 3D models n their textures
 - `site`, `docs`, `DEVLOG.md`: the class site. `CGDD > Export Trace Docs` updates it
 
 Numbers u can tune are at the top of each script (`@tune`) n in the Inspector.
