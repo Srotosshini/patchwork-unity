@@ -28,7 +28,7 @@ window.CGDD_LANG = {
       "view-script": "查看脚本",
       "flow-loading": "图正在画…",
       "flow-empty": "流程图是空的。",
-      "flow-no-role": "还没有带 @role 的玩法脚本。让 Agent 在脚本头加 @role / @calls / @tune，再点 CGDD → Export Trace Docs。",
+      "flow-no-role": "还没有带 @role 的玩法脚本。在脚本头加 @role / @calls / @tune，再点 CGDD → Export Trace Docs。",
       "flow-fail": "图没有画出来（{message}）。下面是原始文本。",
       "data-missing": "没有读到 data/bundle.js。在 Unity 里点 CGDD → Export Trace Docs，再点 CGDD → Open Student Site。",
       "screen-stamp": "录屏占位 / recording placeholder",
@@ -67,7 +67,7 @@ window.CGDD_LANG = {
       "view-script": "view script",
       "flow-loading": "Drawing…",
       "flow-empty": "The flowchart is empty.",
-      "flow-no-role": "No @role scripts yet. Ask your Agent to add @role / @calls / @tune on gameplay scripts, then CGDD → Export Trace Docs.",
+      "flow-no-role": "No @role scripts yet. Add @role / @calls / @tune on gameplay scripts, then CGDD → Export Trace Docs.",
       "flow-fail": "The diagram did not draw ({message}). Raw text is below.",
       "data-missing": "Could not read data/bundle.js. In Unity, use CGDD → Export Trace Docs, then CGDD → Open Student Site.",
       "screen-stamp": "Recording placeholder",
@@ -82,7 +82,7 @@ window.CGDD_LANG = {
   docs: {
     zh: {
       challenge: "# 挑战怎么变\n\n先看输赢规则变不变，再看玩家的动词变不变。两个都不变，就还是同一个游戏，只是更紧或更松。\n\n| 挑战变化 | 输赢是否变 | 动词是否变 | 数据 | 脚本.字段 |\n| --- | --- | --- | --- | --- |\n| 起步：（写下基准手感） | —（这是基准） | —（写下玩家动词） | 字段=默认值 | ScriptName.field |\n",
-      devlog: "# DEVLOG\n\n这个文件只往后加，不改旧记录。示例两条留下来，给学生看格式。\n\n只记游戏本身：动词、输赢、压力、玩家能感到的变化。\n网站语言、流程图外观、点节点看脚本，不进 Interaction，也不进 Stage Reflection。\n\n每次游戏改动追加一节 `## Interaction NNN — 标题`。\n一轮阶段结束如果要做取舍，再追加 `## Stage Reflection NNN — 标题`，里面写 Keep / Change / Cut，以及接受或拒绝了 AI 的什么建议。取舍只谈游戏。\n\n## Interaction 000 — EXAMPLE（示例，不要删）\n\n- 日期：—\n- 谁提出的：老师（示例）\n- 请求：把某个可调参数拧紧，看看还算不算同一个游戏。\n- 做了什么：示例而已，没有改当前代码。如果真改，只动一个 `@tune` 字段。\n- 结果：玩家的动词没变。输赢规则没变。变的是压力，不是玩法骨架。\n\n## Stage Reflection 000 — EXAMPLE（示例，不要删）\n\n### Keep\n- 能一句话说清的核心动词，和一个清楚的输赢。\n\n### Change\n- 真要变难，优先拧一个已有的 `@tune`，不先加新系统。\n\n### Cut\n- 不做商店，不做复杂库存，不做跟本课无关的优化。\n\n### AI\n- Accept：用现有字段调手感，少开新脚本。\n- Reject：上 GraphView、对象池、大段场景 YAML。这课要看的是脚本关系和可调数字。\n"
+      devlog: "# DEVLOG\n\n这个文件只往后加，不改旧记录。示例两条留下来，给学生看格式。\n\n只记游戏本身：动词、输赢、压力、玩家能感到的变化。\n网站语言、流程图外观、点节点看脚本，不进 Interaction，也不进 Stage Reflection。\n\n每次游戏改动追加一节 `## Interaction NNN — 标题`。\n一轮阶段结束如果要做取舍，再追加 `## Stage Reflection NNN — 标题`，里面写 Keep / Change / Cut。取舍只谈游戏。\n\n## Interaction 000 — EXAMPLE（示例，不要删）\n\n- 日期：—\n- 谁提出的：老师（示例）\n- 请求：把某个可调参数拧紧，看看还算不算同一个游戏。\n- 做了什么：示例而已，没有改当前代码。如果真改，只动一个 `@tune` 字段。\n- 结果：玩家的动词没变。输赢规则没变。变的是压力，不是玩法骨架。\n\n## Stage Reflection 000 — EXAMPLE（示例，不要删）\n\n### Keep\n- 能一句话说清的核心动词，和一个清楚的输赢。\n\n### Change\n- 真要变难，优先拧一个已有的 `@tune`，不先加新系统。\n\n### Cut\n- 不做商店，不做复杂库存，不做跟本课无关的优化。\n"
     }
   },
   phrases: [

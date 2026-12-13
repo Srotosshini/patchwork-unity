@@ -5,8 +5,8 @@ Only append. Do not edit old sections. Two samples stay so students can see the 
 Only changes to the game itself are logged: the verb, win and loss, pressure, and what the player can feel.
 Site language, diagram styling, and click-to-read-script do not go into an Interaction or a Stage Reflection.
 
-Each gameplay change should add a section `## Interaction NNN — title` (the Agent can append this when it changes the game).
-Add `## Stage Reflection NNN — title` only when you ask for one: Keep / Change / Cut, and which AI suggestions you accepted or rejected. That reflection stays on the game.
+Each gameplay change should add a section `## Interaction NNN — title`.
+Add `## Stage Reflection NNN — title` only when you ask for one: Keep / Change / Cut. That reflection stays on the game.
 
 ## Interaction 000 — EXAMPLE (sample, do not delete)
 
@@ -26,10 +26,6 @@ Add `## Stage Reflection NNN — title` only when you ask for one: Keep / Change
 
 ### Cut
 - No shop, no deep inventory, no optimization that is off-lesson.
-
-### AI
-- Accept: tune feel with existing fields; avoid opening new scripts.
-- Reject: GraphView, object pools, long hand-written scene YAML. This class is about script relationships and tunable numbers.
 
 ## Interaction 001 — first playable level in Unity
 
