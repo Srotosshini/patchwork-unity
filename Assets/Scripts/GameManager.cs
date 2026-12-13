@@ -178,7 +178,7 @@ public class GameManager : MonoBehaviour
         {
             screen = Screen.Paused;
             player.controlEnabled = false;
-            ui.ShowCard("Paused", "Take your time.", "Keep playing", Resume, "Title", ShowTitle);
+            ui.ShowCard("Paused", "Take your time. M turns the music off or on.", "Keep playing", Resume, "Title", ShowTitle);
         }
     }
 }

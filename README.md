@@ -13,7 +13,7 @@ Made in Unity for CGDD F26 by Maliha Nahiyan Srotosshini.
 Open the project in Unity **6000.3.4f1**, open `Assets/Scenes/Patchwork.unity` n press Play.
 
 - `WASD` or arrows: move
-- `Z`: undo, `R`: restart, `Esc`: menu
+- `Z`: undo, `R`: restart, `Esc`: menu, `M`: music
 
 Find the lost object, carry it to the Creation Spot, n it wakes up as a friend. Don't touch thorns or fall in a pit.
 

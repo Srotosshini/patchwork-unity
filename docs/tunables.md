@@ -18,6 +18,8 @@ Generated from `@tune` headers by the menu `CGDD/Export Trace Docs`. Hand edits 
 | LevelRoom | fallSeconds | float | 0.02-0.2 | 0.06 | how long falling one tile takes |
 | LevelRoom | humpHeight | float | 0-0.5 | 0.14 | how much the Worm humps up while it walks |
 | LevelRoom | leanDegrees | float | 0-60 | 28 | how far the head turns towards a move |
+| MusicPlayer | volume | float | 0-1 | 0.8 | how loud the music is |
+| MusicPlayer | tempo | float | 50-110 | 72 | beats per minute |
 | SoundPlayer | volume | float | 0-1 | 0.35 | how loud every sound is |
 | TitleStage | bobHeight | float | 0-0.5 | 0.07 | how far the letters float up and down |
 | TitleStage | bobSpeed | float | 0-5 | 1.6 | how fast they do it |

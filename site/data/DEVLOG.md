@@ -70,3 +70,11 @@ Add `## Stage Reflection NNN — title` only when you ask for one: Keep / Change
 - Request: the full game in Unity.
 - What changed: all 6 levels, my models, opening story, hints, win n game over cards, ending. Undo works after dying too, so a mistake costs one move n not the whole level.
 - Result: same win, loss n verb as before. Dying is softer because of the undo.
+
+## Interaction 006 — music
+
+- Date: 2026-12-13
+- Who asked: Maliha
+- Request: sound n music in the game.
+- What changed: the slow music box tune from the browser version plays in Unity too. M turns it off or on.
+- Result: no rule changed. It just feels calmer while u think.

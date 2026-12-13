@@ -7,6 +7,7 @@ flowchart TD
   LevelCamera("<b>LevelCamera</b><br/>frames the whole level and drifts towards the Worm")
   LevelRoom("<b>LevelRoom</b><br/>shows one level and animates every move")
   Levels("<b>Levels</b><br/>the six level maps")
+  MusicPlayer("<b>MusicPlayer</b><br/>the background music: a slow music-box tune, made by the code")
   RoomPieces("<b>RoomPieces</b><br/>the set of prefabs that rooms are built from")
   Rules("<b>Rules</b><br/>the rules: moving, pushing, falling, winning and losing")
   SoundPlayer("<b>SoundPlayer</b><br/>soft music-box sounds, made by the code")
@@ -37,6 +38,6 @@ flowchart TD
   classDef ui fill:#efe6cf,stroke:#c4841a,color:#1a140e,stroke-width:2px
   classDef other fill:#efe6cf,stroke:#1a140e,color:#1a140e,stroke-width:2px
   class GameManager,WormController manager
-  class SoundPlayer actor
+  class MusicPlayer,SoundPlayer actor
   class GameUI ui
   class EndingStage,LevelCamera,LevelRoom,Levels,RoomPieces,Rules,TitleStage other

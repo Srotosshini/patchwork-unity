@@ -1,8 +1,9 @@
 using System.Collections;
 using System.IO;
+using Unity.Collections;
 using UnityEngine;
 
-// Plays the game by itself and saves every frame, to test all six levels and make a video. It only
+// Plays the game by itself and saves every frame and the sound, to test all six levels and make a video. It only
 // runs when the built game is started with "-record <folder>".
 public class GameRecorder : MonoBehaviour
 {
@@ -23,6 +24,7 @@ public class GameRecorder : MonoBehaviour
 
     string folder;
     int frame;
+    BinaryWriter soundFile;
     int savedProgress;
 
     void Awake()
@@ -35,6 +37,9 @@ public class GameRecorder : MonoBehaviour
         Time.captureFramerate = FramesPerSecond;
         savedProgress = manager.LevelsDone;
         PlayerPrefs.DeleteAll(); // a new player, for the video. The real progress comes back at the end
+        soundFile = new BinaryWriter(File.Create(Path.Combine(folder, "sound.raw")));
+        Debug.Log($"SOUND {AudioSettings.outputSampleRate} {AudioSettings.speakerMode}");
+        AudioRenderer.Start();
         StartCoroutine(Run());
         StartCoroutine(SaveFrames());
     }
@@ -47,7 +52,16 @@ public class GameRecorder : MonoBehaviour
             Texture2D picture = ScreenCapture.CaptureScreenshotAsTexture();
             File.WriteAllBytes(Path.Combine(folder, $"{frame++:00000}.jpg"), picture.EncodeToJPG(92));
             Destroy(picture);
+            if (soundFile != null) SaveSound();
         }
+    }
+
+    // The sound that belongs to this one frame.
+    void SaveSound()
+    {
+        using var samples = new NativeArray<float>(AudioRenderer.GetSampleCountForCaptureFrame() * 2, Allocator.Temp);
+        AudioRenderer.Render(samples);
+        foreach (float sample in samples) soundFile.Write(sample);
     }
 
     IEnumerator Run()
@@ -77,6 +91,9 @@ public class GameRecorder : MonoBehaviour
         PlayerPrefs.SetInt("patchwork-levels-done", savedProgress);
         PlayerPrefs.Save();
         File.WriteAllText(Path.Combine(folder, "done.txt"), frame.ToString());
+        AudioRenderer.Stop();
+        soundFile.Dispose();
+        soundFile = null;
         Application.Quit();
     }
 }

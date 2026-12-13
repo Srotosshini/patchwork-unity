@@ -242,6 +242,7 @@ public static class GameBuilder
         var player = new GameObject("Player").AddComponent<WormController>();
         var ui = new GameObject("UI").AddComponent<GameUI>();
         ui.font = AssetDatabase.LoadAssetAtPath<Font>("Assets/Fonts/PatrickHand.ttf");
+        new GameObject("Music", typeof(AudioSource), typeof(MusicPlayer));
         var sound = new GameObject("Sound", typeof(AudioSource)).AddComponent<SoundPlayer>();
 
         var manager = new GameObject("Game Manager").AddComponent<GameManager>();
